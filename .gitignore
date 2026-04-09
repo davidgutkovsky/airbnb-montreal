@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Generated datasets (reproducible from data/listings.csv)
+clean_listings.csv
+segmented_listings.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python cache
+__pycache__/
+*.pyc
